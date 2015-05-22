@@ -1,6 +1,4 @@
-Welcome to the node wiki!
-
-h2. test
+## Welcome to the node wiki!
 <pre>
 my code!
 </pre>
